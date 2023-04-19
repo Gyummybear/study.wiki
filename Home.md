@@ -16,3 +16,5 @@ Welcome to the study wiki!
   * 용어 2-1 
 # 문서링
 [Test] (https://github.com/Gyummybear/study)
+[미생성 문서 1] (https://github.com/Gyummybear/study/wiki/미생성)
+[[미생성 문서2]]
